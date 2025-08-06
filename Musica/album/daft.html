@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daft Punk</title>
+  <!-- Bootstrap CSS -->
+  <link href="../../css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../../styles.css">
+  <style>
+
+body {
+  background-image: url('../../Musica/img/daft.webp'); /* Cambia la ruta según la ubicación de tu imagen */
+  background-size: cover; /* Ajusta la imagen para que cubra todo el fondo */
+  background-position: center; /* Centra la imagen en la pantalla */
+  background-repeat: no-repeat; /* Evita que la imagen se repita */
+  background-attachment: fixed; /* Fija la imagen al fondo mientras haces scroll */
+  color: #ffffff; /* Ajusta el color del texto para que contraste con la imagen de fondo */
+}
+
+    .audio-container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .audio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 25px;
+      padding: 20px;
+    }
+
+    .audio-card {
+      background: #f8f9fa;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+      height: 100%;
+    }
+
+    .audio-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .audio-info {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .audio-thumbnail {
+      width: 150px;
+      height: 150px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      object-fit: cover;
+    }
+
+    .audio-details {
+      width: 100%;
+    }
+
+    .audio-title {
+      font-size: 1.4rem;
+      font-weight: bold;
+      margin: 0 0 5px 0;
+      color: #2c3e50;
+    }
+
+    .audio-artist {
+      font-size: 1rem;
+      color: #7f8c8d;
+      margin: 0 0 15px 0;
+    }
+
+    .custom-audio-player {
+      width: 100%;
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 10px;
+    }
+
+    .custom-audio-player audio {
+      width: 100%;
+    }
+
+    /* Estilizando los controles de audio nativos */
+    audio::-webkit-media-controls-panel {
+      background-color: #ffffff;
+    }
+
+    audio::-webkit-media-controls-play-button {
+      background-color: #007bff;
+      border-radius: 50%;
+    }
+
+    audio::-webkit-media-controls-timeline {
+      background-color: #e9ecef;
+      border-radius: 25px;
+    }
+
+    audio::-webkit-media-controls-current-time-display,
+    audio::-webkit-media-controls-time-remaining-display {
+      color: #2c3e50;
+    }
+
+    /* Responsive para pantallas pequeñas */
+    @media (max-width: 768px) {
+      .audio-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 15px;
+      }
+
+      .audio-thumbnail {
+        width: 120px;
+        height: 120px;
+      }
+    }
+
+    .header-title {
+      text-align: center;
+      font-size: 1rem; /* Ajuste del tamaño del título principal */
+      font-weight: bold;
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.822);
+      color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      margin: 20px auto;
+      width: fit-content;
+    }
+
+    .header-title {
+  margin-top: 70px; /* Separa el título de la barra superior */
+  text-align: center; /* Centra el texto del título */
+  font-size: 1.5rem; /* Tamaño del texto */
+  font-weight: bold; /* Grosor del texto */
+  color: #ffffff; /* Color del texto */
+  }
+
+  </style>
+</head>
+<body>
+  <!-- Mantenemos el header original -->
+  <header class="bg-dark text-white py-3 text-center">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../../index.html">Enterparadise</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <!-- Botón de Películas -->
+            <li class="nav-item dropdown">
+              <div class="d-flex align-items-center">
+                <a class="nav-link me-1" href="../../peliculas.html">Películas</a>
+                <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="genreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="visually-hidden">Toggle Dropdown</span>
+                </a>
+              </div>
+              <ul class="dropdown-menu" aria-labelledby="genreDropdown">
+                <li><a class="dropdown-item" href="../../Peliculas/terror.html">Terror</a></li>
+                <li><a class="dropdown-item" href="../../Peliculas/romance.html">Romance</a></li>
+                <li><a class="dropdown-item" href="../../Peliculas/drama.html">Drama</a></li>
+                <li><a class="dropdown-item" href="../../Peliculas/accion.html">Acción</a></li>
+              </ul>
+            </li>
+            <!-- Botón de Libros -->
+            <li class="nav-item dropdown">
+              <div class="d-flex align-items-center">
+                <a class="nav-link me-1" href="../../libros.html">Libros</a>
+                <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="booksDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="visually-hidden">Toggle Dropdown</span>
+                </a>
+              </div>
+              <ul class="dropdown-menu" aria-labelledby="booksDropdown">
+                <li><a class="dropdown-item" href="../../Libros/generos/ficcion.html">Ficción</a></li>
+                <li><a class="dropdown-item" href="../../Libros/generos/romance.html">Romance</a></li>
+                <li><a class="dropdown-item" href="../../Libros/generos/misterio.html">Misterio</a></li>
+                <li><a class="dropdown-item" href="../../Libros/generos/fantasia.html">Fantasía</a></li>
+              </ul>
+            </li>
+            <!-- Botón de Música -->
+            <li class="nav-item dropdown">
+              <div class="d-flex align-items-center">
+                <a class="nav-link me-1" href="../../musica.html">Música</a>
+                <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="musicDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="visually-hidden">Toggle Dropdown</span>
+                </a>
+              </div>
+              <ul class="dropdown-menu" aria-labelledby="musicDropdown">
+                <li><a class="dropdown-item" href="../../Musica/rock.html">Rock</a></li>
+                <li><a class="dropdown-item" href="../../Musica/pop.html">Pop</a></li>
+                <li><a class="dropdown-item" href="../../Musica/edm.html">EDM</a></li>
+                <li><a class="dropdown-item" href="../../Musica/reggae.html">Reggae</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contenedor principal para los reproductores de audio -->
+  <div class="header-title">Daft Punk: Discovery</div>
+  <div class="audio-container">
+    <div class="audio-grid">
+      <!-- Reproductor de audio 1 -->
+      <div class="audio-card">
+        <div class="audio-info">
+          <img src="../../Musica/img/daft.jpg" alt="Album Cover" class="audio-thumbnail">
+          <div class="audio-details">
+            <h3 class="audio-title">Audio 1</h3>
+            <p class="audio-artist">Daft Punk</p>
+          </div>
+        </div>
+        <div class="custom-audio-player">
+          <audio controls>
+            <source src="" type="audio/mpeg">
+            Tu navegador no soporta el elemento de audio.
+          </audio>
+        </div>
+      </div>
+
+      <!-- Reproductor de audio 2 -->
+      <div class="audio-card">
+        <div class="audio-info">
+          <img src="../../Musica/img/daft.jpg" alt="Album Cover" class="audio-thumbnail">
+          <div class="audio-details">
+            <h3 class="audio-title">Audio 2</h3>
+            <p class="audio-artist">Daft Punk</p>
+          </div>
+        </div>
+        <div class="custom-audio-player">
+          <audio controls>
+            <source src="" type="audio/mpeg">
+            Tu navegador no soporta el elemento de audio.
+          </audio>
+        </div>
+      </div>
+
+      <!-- Reproductor de audio 3 -->
+      <div class="audio-card">
+        <div class="audio-info">
+          <img src="../../Musica/img/daft.jpg" alt="Album Cover" class="audio-thumbnail">
+          <div class="audio-details">
+            <h3 class="audio-title">Audio 3</h3>
+            <p class="audio-artist">Daft Punk</p>
+          </div>
+        </div>
+        <div class="custom-audio-player">
+          <audio controls>
+            <source src="" type="audio/mpeg">
+            Tu navegador no soporta el elemento de audio.
+          </audio>
+        </div>
+      </div>
+
+            <!-- Reproductor de audio 4 -->
+            <div class="audio-card">
+                <div class="audio-info">
+                  <img src="../../Musica/img/daft.jpg" alt="Album Cover" class="audio-thumbnail">
+                  <div class="audio-details">
+                    <h3 class="audio-title">Audio 4</h3>
+                    <p class="audio-artist">Daft Punk</p>
+                  </div>
+                </div>
+                <div class="custom-audio-player">
+                  <audio controls>
+                    <source src="" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                  </audio>
+                </div>
+              </div>
+
+                    <!-- Reproductor de audio 5 -->
+      <div class="audio-card">
+        <div class="audio-info">
+          <img src="../../Musica/img/daft.jpg" alt="Album Cover" class="audio-thumbnail">
+          <div class="audio-details">
+            <h3 class="audio-title">Audio 5</h3>
+            <p class="audio-artist">Daft Punk</p>
+          </div>
+        </div>
+        <div class="custom-audio-player">
+          <audio controls>
+            <source src="" type="audio/mpeg">
+            Tu navegador no soporta el elemento de audio.
+          </audio>
+        </div>
+      </div>
+
+      <!-- Reproductor de audio 6 -->
+      <div class="audio-card">
+        <div class="audio-info">
+          <img src="../../Musica/img/daft.jpg" alt="Album Cover" class="audio-thumbnail">
+          <div class="audio-details">
+            <h3 class="audio-title">Audio 6</h3>
+            <p class="audio-artist">Daft Punk</p>
+          </div>
+        </div>
+        <div class="custom-audio-player">
+          <audio controls>
+            <source src="" type="audio/mpeg">
+            Tu navegador no soporta el elemento de audio.
+          </audio>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2025 Enterparadise. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="../../js/bootstrap.min.js"></script>
+  <script src="../../barra.js"></script>
+</body>
+</html>

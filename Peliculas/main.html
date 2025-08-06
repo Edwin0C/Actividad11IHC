@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Player</title>
+  <!-- Bootstrap CSS -->
+  <link href="../css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    body {
+      /* Reemplaza 'ruta-a-tu-imagen.jpg' con la ruta de tu imagen de fondo */
+      background-image: url('/Actividad9IHC/Peliculas/img/cine.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+    }
+
+    /* Overlay oscuro semi-transparente para mejorar la legibilidad */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(0, 0, 0, 0.6);
+      z-index: 0;
+    }
+
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+    }
+
+    .video-container {
+      position: relative;
+      z-index: 1;
+      max-width: 1000px;
+      margin: 120px auto 40px; /* Aumentado el margen superior para la barra fija */
+      padding: 20px;
+    }
+
+    .video-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    }
+
+    .video-title {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: white;
+      text-align: center;
+    }
+
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; /* Aspecto 16:9 */
+      height: 0;
+      overflow: hidden;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .video-wrapper video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .video-description {
+      color: white;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    footer {
+      position: relative;
+      z-index: 1;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header con navbar fijo -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html">Enterparadise</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <!-- Botón de Películas -->
+            <li class="nav-item dropdown">
+              <div class="d-flex align-items-center">
+                <a class="nav-link me-1" href="../peliculas.html">Películas</a>
+                <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="genreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="visually-hidden">Toggle Dropdown</span>
+                </a>
+              </div>
+              <ul class="dropdown-menu" aria-labelledby="genreDropdown">
+                <li><a class="dropdown-item" href="../Peliculas/terror.html">Terror</a></li>
+                <li><a class="dropdown-item" href="../Peliculas/romance.html">Romance</a></li>
+                <li><a class="dropdown-item" href="../Peliculas/drama.html">Drama</a></li>
+                <li><a class="dropdown-item" href="../Peliculas/accion.html">Acción</a></li>
+              </ul>
+            </li>
+                       <!-- Botón de Libros -->
+            <li class="nav-item dropdown">
+              <div class="d-flex align-items-center">
+                <a class="nav-link me-1" href="../libros.html">Libros</a>
+                <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="booksDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="visually-hidden">Toggle Dropdown</span>
+                </a>
+              </div>
+              <ul class="dropdown-menu" aria-labelledby="booksDropdown">
+                <li><a class="dropdown-item" href="../Libros/generos/ficcion.html">Ficción</a></li>
+                <li><a class="dropdown-item" href="../Libros/generos/romance.html">Romance</a></li>
+                <li><a class="dropdown-item" href="../Libros/generos/misterio.html">Misterio</a></li>
+                <li><a class="dropdown-item" href="../Libros/generos/ficcion.html">Fantasía</a></li>
+              </ul>
+            </li>
+            <!-- Botón de Música -->
+            <li class="nav-item dropdown">
+              <div class="d-flex align-items-center">
+                <a class="nav-link me-1" href="../musica.html">Música</a>
+                <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="musicDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="visually-hidden">Toggle Dropdown</span>
+                </a>
+              </div>
+              <ul class="dropdown-menu" aria-labelledby="musicDropdown">
+                <li><a class="dropdown-item" href="../Musica/rock.html">Rock</a></li>
+                <li><a class="dropdown-item" href="../Musica/pop.html">Pop</a></li>
+                <li><a class="dropdown-item" href="../Musica/edm.html">EDM</a></li>
+                <li><a class="dropdown-item" href="../Musica/reggae.html">Reggae</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contenedor principal para el reproductor de video -->
+  <div class="video-container">
+    <div class="video-card">
+      <h1 class="video-title">Trailer</h1>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="../Peliculas/img/cri.mp4" type="video/mp4">
+          Tu navegador no soporta el elemento de video.
+        </video>
+      </div>
+      <p class="video-description">
+      </p>
+    </div>
+  </div>
+
+  <!-- Footer original -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2025 Enterparadise. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="../js/bootstrap.min.js"></script>
+  <script src="../barra.js"></script>
+</body>
+</html>

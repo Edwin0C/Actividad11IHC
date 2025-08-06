@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Libros</title>
+  <!-- Bootstrap CSS -->
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      background-image: url('../Actividad9IHC/Libros/img/biblio.jpg'); /* Cambia 'fondo.jpg' por la ruta de tu imagen */
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: #fff;
+    }
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .gallery-item {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      padding: 15px;
+      transition: transform 0.3s;
+    }
+    .gallery-item:hover {
+      transform: translateY(-5px);
+    }
+    .gallery-item img {
+      width: 120px;
+      height: 120px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+    .gallery-item .info {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .gallery-item a {
+      text-decoration: none;
+      color: #000;
+      font-size: 1.2rem;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    .gallery-item a:hover {
+      color: #007bff;
+    }
+    .gallery-item p {
+      font-size: 1rem;
+      color: #555;
+      margin: 0;
+    }
+    .header-title {
+      text-align: center;
+      font-size: 2rem; /* Ajuste del tamaño del título principal */
+      font-weight: bold;
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      margin: 20px auto;
+      width: fit-content;
+    }
+
+    .header-title {
+  margin-top: 40px; /* Separa el título de la barra superior */
+  text-align: center; /* Centra el texto del título */
+  font-size: 2rem; /* Tamaño del texto */
+  font-weight: bold; /* Grosor del texto */
+  color: #ffffff; /* Color del texto */
+  }
+
+  </style>
+</head>
+<body>
+  <header class="bg-dark text-white py-3 text-center">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Enterparadise</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <li class="nav-item dropdown">
+              <div class="d-flex align-items-center">
+                <a class="nav-link me-1" href="peliculas.html">Películas</a>
+                <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="genreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="visually-hidden">Toggle Dropdown</span>
+                </a>
+              </div>
+              <ul class="dropdown-menu" aria-labelledby="genreDropdown">
+                <li><a class="dropdown-item" href="Peliculas/terror.html">Terror</a></li>
+                <li><a class="dropdown-item" href="Peliculas/romance.html">Romance</a></li>
+                <li><a class="dropdown-item" href="Peliculas/drama.html">Drama</a></li>
+                <li><a class="dropdown-item" href="Peliculas/accion.html">Acción</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <div class="d-flex align-items-center">
+                <a class="nav-link me-1" href="libros.html">Libros</a>
+                <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="booksDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="visually-hidden">Toggle Dropdown</span>
+                </a>
+              </div>
+              <ul class="dropdown-menu" aria-labelledby="booksDropdown">
+                <li><a class="dropdown-item" href="Libros/generos/ficcion.html">Ficción</a></li>
+                <li><a class="dropdown-item" href="Libros/generos/romance.html">Romance</a></li>
+                <li><a class="dropdown-item" href="Libros/generos/misterio.html">Misterio</a></li>
+                <li><a class="dropdown-item" href="Libros/generos/fantasia.html">Fantasía</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <div class="d-flex align-items-center">
+                <a class="nav-link me-1" href="musica.html">Música</a>
+                <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="musicDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="visually-hidden">Toggle Dropdown</span>
+                </a>
+              </div>
+              <ul class="dropdown-menu" aria-labelledby="musicDropdown">
+                <li><a class="dropdown-item" href="Musica/rock.html">Rock</a></li>
+                <li><a class="dropdown-item" href="Musica/pop.html">Pop</a></li>
+                <li><a class="dropdown-item" href="Musica/edm.html">EDM</a></li>
+                <li><a class="dropdown-item" href="Musica/reggae.html">Reggae</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="header-title">Lista de Libros</div>
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="Libros/img/1alicia.png" alt="Alicia">
+        <div class="info">
+          <a href="Libros/libros/alicia.html">Alicia en el País de las Maravillas</a>
+          <p>Una aventura fantástica por un mundo mágico y extraño.</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Libros/img/2cien.png" alt="Cien años">
+        <div class="info">
+          <a href="Libros/libros/cien.html">Cien Años de Soledad</a>
+          <p>La épica historia de la familia Buendía.</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="Libros/img/3dorian.png" alt="El retrato de Dorian Gray">
+        <div class="info">
+          <a href="Libros/libros/dorian.html">El Retrato de Dorian Gray</a>
+          <p>Un joven cuya alma queda atrapada en un retrato mientras busca el placer eterno.</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Libros/img/4gulliver.png" alt="Los viajes de Gulliver">
+        <div class="info">
+          <a href="Libros/libros/gulliver.html">Los Viajes de Gulliver</a>
+          <p>Una sátira política en forma de aventuras fantásticas.</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Libros/img/5invisible.png" alt="El hombre invisible">
+        <div class="info">
+          <a href="Libros/libros/invisible.html">El Hombre Invisible</a>
+          <p>Un científico cuya obsesión con el poder lo lleva a la locura.</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Libros/img/6julieta.png" alt="Romeo y Julieta">
+        <div class="info">
+          <a href="Libros/libros/julieta.html">Romeo y Julieta</a>
+          <p>La trágica historia de dos amantes enfrentados por sus familias.</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Libros/img/7kafka.png" alt="La metamorfosis">
+        <div class="info">
+          <a href="Libros/libros/kafka.html">La Metamorfosis</a>
+          <p>Un hombre despierta un día convertido en un enorme insecto.</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Libros/img/8moby.png" alt="Moby Dick">
+        <div class="info">
+          <a href="Libros/libros/moby.html">Moby Dick</a>
+          <p>La obsesiva caza de una ballena blanca por el capitán Ahab.</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Libros/img/9paramo.png" alt="Pedro Páramo">
+        <div class="info">
+          <a href="Libros/libros/paramo.html">Pedro Páramo</a>
+          <p>Una obra maestra del realismo mágico que explora la muerte y el pasado.</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Libros/img/10principito.png" alt="El Principito">
+        <div class="info">
+          <a href="Libros/libros/principito.html">El Principito</a>
+          <p>Un cuento filosófico que celebra la inocencia y la imaginación.</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Libros/img/11quijote.png" alt="Don Quijote de la Mancha">
+        <div class="info">
+          <a href="Libros/libros/quijote.html">Don Quijote de la Mancha</a>
+          <p>La épica historia del caballero de la triste figura y su fiel escudero.</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Libros/img/12viaje.png" alt="Viaje al centro de la Tierra">
+        <div class="info">
+          <a href="Libros/libros/viaje.html">Viaje al Centro de la Tierra</a>
+          <p>Una aventura subterránea que combina ciencia y ficción.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2025 Enterparadise. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="js/bootstrap.min.js"></script>
+  <script src="barra.js"></script>
+  <script src="dark.js"></script>
+</body>
+</html>

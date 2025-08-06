@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enterparadise</title>
+  <!-- Bootstrap CSS -->
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="bg-dark text-white py-3 text-center">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Enterparadise</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <!-- Botón de Películas -->
+            <li class="nav-item dropdown">
+              <!-- Dividimos en dos enlaces: uno para la navegación y otro para el dropdown -->
+              <div class="d-flex align-items-center">
+                <a class="nav-link me-1" href="peliculas.html">Películas</a>
+                <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" 
+                   id="genreDropdown" role="button" 
+                   data-bs-toggle="dropdown" 
+                   aria-expanded="false">
+                  <span class="visually-hidden">Toggle Dropdown</span>
+                </a>
+              </div>
+              <ul class="dropdown-menu" aria-labelledby="genreDropdown">
+                <li><a class="dropdown-item" href="Peliculas/terror.html">Terror</a></li>
+                <li><a class="dropdown-item" href="Peliculas/romance.html">Romance</a></li>
+                <li><a class="dropdown-item" href="Peliculas/drama.html">Drama</a></li>
+                <li><a class="dropdown-item" href="Peliculas/accion.html">Acción</a></li>
+              </ul>
+            </li>
+    
+            <!-- Botón de Libros -->
+            <li class="nav-item dropdown">
+              <div class="d-flex align-items-center">
+                <a class="nav-link me-1" href="libros.html">Libros</a>
+                <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" 
+                   id="booksDropdown" role="button" 
+                   data-bs-toggle="dropdown" 
+                   aria-expanded="false">
+                  <span class="visually-hidden">Toggle Dropdown</span>
+                </a>
+              </div>
+              <ul class="dropdown-menu" aria-labelledby="booksDropdown">
+                <li><a class="dropdown-item" href="Libros/generos/ficcion.html">Ficción</a></li>
+                <li><a class="dropdown-item" href="Libros/generos/romance.html">Romance</a></li>
+                <li><a class="dropdown-item" href="Libros/generos/misterio.html">Misterio</a></li>
+                <li><a class="dropdown-item" href="Libros/generos/fantasia.html">Fantasía</a></li>
+              </ul>
+            </li>
+    
+            <!-- Botón de Música -->
+            <li class="nav-item dropdown">
+              <div class="d-flex align-items-center">
+                <a class="nav-link me-1" href="musica.html">Música</a>
+                <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" 
+                   id="musicDropdown" role="button" 
+                   data-bs-toggle="dropdown" 
+                   aria-expanded="false">
+                  <span class="visually-hidden">Toggle Dropdown</span>
+                </a>
+              </div>
+              <ul class="dropdown-menu" aria-labelledby="musicDropdown">
+                <li><a class="dropdown-item" href="Musica/rock.html">Rock</a></li>
+                <li><a class="dropdown-item" href="Musica/pop.html">Pop</a></li>
+                <li><a class="dropdown-item" href="Musica/edm.html">EDM</a></li>
+                <li><a class="dropdown-item" href="Musica/reggae.html">Reggae</a></li>
+              </ul>
+            </li>
+          </ul>
+
+          <div class="form-check form-switch text-light ms-auto">
+            <input class="form-check-input" type="checkbox" id="darkModeSwitch" aria-label="Modo Oscuro">
+            <label class="form-check-label" for="darkModeSwitch">
+              🌙
+            </label>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+  
+  <!-- Carrusel Principal -->
+  <div class="container my-5">
+    <div id="movieCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row align-items-center">
+            <div class="col-md-4">
+              <img src="img/movie1.png" alt="image1" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-8">
+              <h2>My Life As A Dog</h2>
+              <p>Historia de Lasse Hallstrom sobre los intentos de un niño de 12 años por 
+              sobrellevar sus problemas emocionales en 1950.</p>
+              <p><strong>Director:</strong> Lasse Hallström</p>
+              <p><strong>Año:</strong> 1985</p>
+              <p><strong>Género:</strong> Drama</p>
+              <p><a href="Peliculas/main.html" class="action-button">Ver Trailer</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row align-items-center">
+            <div class="col-md-4">
+              <img src="img/amarillo.png" alt="image3" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-8">
+              <h2>El Rey Amarillo</h2>
+              <p>El Rey de Amarillo, también traducido como El Rey Amarillo, es un libro de cuentos de terror
+              sobrenatural del escritor estadounidense Robert W. Chambers, publicado por 
+              primera vez por F. Tennyson Neely en 1895. El libro lleva el nombre de una obra de teatro ficticia 
+              de mismo título que aparece mencionada repetidamente en algunas de las historias,</p>
+              <p><strong>Autor:</strong> Robert William Chambers</p>
+              <p><strong>Año:</strong> 1895</p>
+              <p><strong>Género:</strong> Terror</p>
+              <p><a href="Libros/libros/amarillo.html" class="action-button">Leer</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="row align-items-center">
+            <div class="col-md-4">
+              <img src="img/clams.png" alt="image4" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-8">
+              <h2>Instrumental Relics</h2>
+              <p>Instrumental Relics es un álbum de Clams Casino que reúne sus primeras y 
+              más importantes grabaciones, que podrían haberse perdido en el mundo digital. 
+              El título del álbum sugiere que las pistas se han rescatado y conservado, como 
+              artefactos de una época olvidada.</p>
+              <p><strong>Autor:</strong> Clams Casino</p>
+              <p><strong>Año:</strong> 2020</p>
+              <p><a href="Musica/album/clams.html" class="action-button">Escuchar</a></p>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+      
+      <button class="carousel-control-prev" type="button" data-bs-target="#movieCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#movieCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Carruseles con hileras de 6 imágenes -->
+  <div class="container my-5">
+    <h2 class="text-left mb-4">Películas</h2>
+
+    <!-- Carrusel 1 -->
+    <div id="extraCoversCarousel1" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row text-center">
+
+            <div class="col-2"><a href="Peliculas/subpelis/hamilton.html"><img src="Peliculas/img/movie1.jpg"
+            alt="movie1" class="img-fluid rounded shadow"><p>That Hamilton Woman (1941)</p></a></div>
+            <div class="col-2"><a href="Peliculas/subpelis/butlove.html"><img src="Peliculas/img/movie2.jpg"
+            alt="movie2" class="img-fluid rounded shadow"><p>I Hate But Love (1962)</p></a></div>
+            <div class="col-2"><a href="Peliculas/subpelis/sanssoleil.html"><img src="Peliculas/img/movie3.jpg"
+            alt="movie3" class="img-fluid rounded shadow"><p>Sans Soleil (1983)</p></a></div>
+            <div class="col-2"><a href="Peliculas/subpelis/tokyotwi.html"><img src="Peliculas/img/movie4.jpg"
+            alt="movie4" class="img-fluid rounded shadow"><p>Tokyo Twilight (1957)</p></a></div>
+            <div class="col-2"><a href="Peliculas/subpelis/pandorabox.html"><img src="Peliculas/img/movie5.jpg"
+            alt="movie5" class="img-fluid rounded shadow"><p>Pandora's Box (1929)</p></a></div>
+            <div class="col-2"><a href="Peliculas/subpelis/lesamurai.html"><img src="Peliculas/img/movie6.jpg"
+            alt="movie6" class="img-fluid rounded shadow"><p>Le Samourai (1967)</p></a></div>
+
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row text-center">
+
+            <div class="col-2"><a href="Peliculas/subpelis/wasfather.html"><img src="Peliculas/img/movie7.jpg"
+            alt="movie7" class="img-fluid rounded shadow"><p>There Was A Father (1942)</p></a></div>
+            <div class="col-2"><a href="Peliculas/subpelis/tess.html"><img src="Peliculas/img/movie8.jpg"
+            alt="movie8" class="img-fluid rounded shadow"><p>Tess (1979)</p></a></div>
+            <div class="col-2"><a href="Peliculas/subpelis/pierrotlefou.html"><img src="Peliculas/img/movie9.jpg"
+            alt="movie9" class="img-fluid rounded shadow"><p>Pierrot Le Fou (1965)</p></a></div>
+            <div class="col-2"><a href="Peliculas/subpelis/solaris.html"><img src="Peliculas/img/movie10.jpg"
+            alt="movie10" class="img-fluid rounded shadow"><p>Solaris (1972)</p></a></div>
+            <div class="col-2"><a href="Peliculas/subpelis/onlysons.html"><img src="Peliculas/img/movie11.jpg"
+            alt="movie11" class="img-fluid rounded shadow"><p>The Only Son (1936)</p></a></div>
+            <div class="col-2"><a href="Peliculas/subpelis/emigrants.html"><img src="Peliculas/img/movie12.jpg"
+            alt="movie12" class="img-fluid rounded shadow"><p>The Emigrants (1971)</p></a></div>
+
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-control-prev" type="button" data-bs-target="#extraCoversCarousel1" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#extraCoversCarousel1" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </div>
+
+    <!-- Carrusel 2 -->
+    <div class="container my-5">
+    <h2 class="text-left mb-4">Música</h2>
+
+    <div id="extraCoversCarousel2" class="carousel slide mt-5" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row text-center">
+
+            <div class="col-2"><a href="Musica/album/travis.html"><img src="Musica/img/1astro.png"
+            alt="Album1" class="img-fluid rounded shadow"><p>Astroworld -Travis Scott</p></a></div>
+            <div class="col-2"><a href="Musica/album/beatles.html"><img src="Musica/img/2beat.png"
+            alt="Album1" class="img-fluid rounded shadow"><p>Abbey Road - The Beatles</p></a></div>
+            <div class="col-2"><a href="Musica/album/black.html"><img src="Musica/img/3black.png"
+            alt="Album1" class="img-fluid rounded shadow"><p>The Beginning - The Black Eyed Peas</p></a></div>
+            <div class="col-2"><a href="Musica/album/daft.html"><img src="Musica/img/4daft.png"
+            alt="Album1" class="img-fluid rounded shadow"><p>Discovery - Daft Punk</p></a></div>
+            <div class="col-2"><a href="Musica/album/deftones.html"><img src="Musica/img/5deftones.png"
+            alt="Album1" class="img-fluid rounded shadow"><p>Koi No Yokan - Deftones</p></a></div>
+            <div class="col-2"><a href="Musica/album/gorilla.html"><img src="Musica/img/6gorillaz.png"
+            alt="Album1" class="img-fluid rounded shadow"><p>Plastic Beach - Gorillaz</p></a></div>
+
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row text-center">
+
+            <div class="col-2"><a href="Musica/album/kate.html"><img src="Musica/img/7kate.png"
+            alt="Album1" class="img-fluid rounded shadow"><p>Kate Bush - Hounds of Love</p></a></div>
+            <div class="col-2"><a href="Musica/album/madvillain.html"><img src="Musica/img/8madvillain.png"
+            alt="Album1" class="img-fluid rounded shadow"><p>Madvillainy - Madvillain</p></a></div>
+            <div class="col-2"><a href="Musica/album/mj.html"><img src="Musica/img/9michael.png"
+            alt="Album1" class="img-fluid rounded shadow"><p>Michael Jackson - HIStory</p></a></div>
+            <div class="col-2"><a href="Musica/album/pink.html"><img src="Musica/img/10pink.png"
+            alt="Album1" class="img-fluid rounded shadow"><p>Pink Floyd - The Dark Side of the Moon</p></a></div>
+            <div class="col-2"><a href="Musica/album/romeo.html"><img src="Musica/img/11romeo.png"
+            alt="Album1" class="img-fluid rounded shadow"><p>Romeo Santos - Formula vol. 1</p></a></div>
+            <div class="col-2"><a href="Musica/album/soad.html"><img src="Musica/img/12soad.png"
+            alt="Album1" class="img-fluid rounded shadow"><p>Toxicity - System of a Down</p></a></div>
+
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-control-prev" type="button" data-bs-target="#extraCoversCarousel2" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#extraCoversCarousel2" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+    </div>
+  </div>
+
+  <div class="container my-5">
+    <h2 class="text-left mb-4">Libros</h2>
+    <!-- Aquí se inserta el nuevo carrusel -->
+
+    <div id="extraCoversCarousel3" class="carousel slide mt-5" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row text-center">
+
+            <div class="col-2"><a href="Libros\libros\alicia.html"><img src="Libros/img/1alicia.png"
+            alt="Libro1" class="img-fluid rounded shadow"><p>Alicia en el País de las Maravillas</p></a></div>
+            <div class="col-2"><a href="Libros\libros\cien.html"><img src="Libros/img/2cien.png"
+            alt="Libro2" class="img-fluid rounded shadow"><p>Cien Años de Soledad</p></a></div>
+            <div class="col-2"><a href="Libros\libros\dorian.html"><img src="Libros/img/3dorian.png"
+            alt="Libro3" class="img-fluid rounded shadow"><p>El Retrato de Dorian Grey</p></a></div>
+            <div class="col-2"><a href="Libros\libros\gulliver.html"><img src="Libros/img/4gulliver.png"
+            alt="Libro4" class="img-fluid rounded shadow"><p>Los Viajes de Gulliver</p></a></div>
+            <div class="col-2"><a href="Libros\libros\invisible.html"><img src="Libros/img/5invisible.png"
+            alt="Libro5" class="img-fluid rounded shadow"><p>El Hombre Invsible</p></a></div>
+            <div class="col-2"><a href="Libros\libros\julieta.html"><img src="Libros/img/6julieta.png"
+            alt="Libro6" class="img-fluid rounded shadow"><p>Romeo y Julieta</p></a></div>
+
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row text-center">
+
+            <div class="col-2"><a href="Libros\libros\kafka.html"><img src="Libros/img/7kafka.png"
+            alt="Libro7" class="img-fluid rounded shadow"><p>La Metamorfosis</p></a></div>
+            <div class="col-2"><a href="Libros\libros\moby.html"><img src="Libros/img/8moby.png"
+            alt="Libro8" class="img-fluid rounded shadow"><p>Moby Dick</p></a></div>
+            <div class="col-2"><a href="Libros\libros\paramo.html"><img src="Libros/img/9paramo.png"
+            alt="Libro9" class="img-fluid rounded shadow"><p>Pedro Páramo</p></a></div>
+            <div class="col-2"><a href="Libros\libros\principito.html"><img src="Libros/img/10principito.png"
+            alt="Libro10" class="img-fluid rounded shadow"><p>El Principito</p></a></div>
+            <div class="col-2"><a href="Libros\libros\quijote.html"><img src="Libros/img/11quijote.png"
+            alt="Libro11" class="img-fluid rounded shadow"><p>Don Quijote de la Mancha</p></a></div>
+            <div class="col-2"><a href="Libros\libros\viaje.html"><img src="Libros/img/12viaje.png"
+            alt="Libro12" class="img-fluid rounded shadow"><p>Viaje al Centro de la Tierra</p></a></div>
+
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-control-prev" type="button" data-bs-target="#extraCoversCarousel3" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#extraCoversCarousel3" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+      </div>
+    </div>
+  
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2025 Enterparadise. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+
+  <script src="barra.js"></script>
+  <script src="dark.js"></script>
+
+</body>
+</html>
